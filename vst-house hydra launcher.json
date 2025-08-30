@@ -1,0 +1,17 @@
+{
+  "name": "VSTHouse Plugins",
+  "search_url": "https://vsthouse.ru/search/?q={query}&t=0",
+  "listing_url": "https://vsthouse.ru/",
+  "parse_rules": {
+    "entries": ".eTitle",       // Container for each plugin listing
+    "title": ".eTitle a",       // Plugin title (text)
+    "details": ".eDetails",     // Optional — for grabbing extra metadata container
+    "download_link": ".button-wrapper a.a-btn",
+    "extra": {
+      "views": ".e-reads .ed-value",
+      "downloads": ".e-loads .ed-value",
+      "author": ".e-author .ed-value a",
+      "date": ".e-date .ed-value"
+    }
+  }
+}
